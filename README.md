@@ -1,5 +1,5 @@
 # web-d-2-536
 AMAZON CLONE PROJECT
 PORTFOLIO 
-student marks management
+student marks managemenT
 
